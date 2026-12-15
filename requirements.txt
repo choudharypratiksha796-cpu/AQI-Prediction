@@ -12,4 +12,7 @@ pandas
 numpy
 scikit-learn
 matplotlib
-xgboost
+xgboost 
+joblib
+groq
+plotly
