@@ -4,4 +4,3 @@ __pycache__/
 .env
 .ipynb_checkpoints/
 "@ | Out-File -Encoding utf8 .gitignore .streamlit/secrets.toml
-aqi_rf_model.pkl
