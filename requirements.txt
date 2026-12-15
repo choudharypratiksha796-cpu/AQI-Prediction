@@ -1,0 +1,15 @@
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+streamlit
+xgboost
+
+##streamlit
+streamlit
+pandas
+numpy
+scikit-learn
+matplotlib
+xgboost
